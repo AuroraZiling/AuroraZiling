@@ -1,5 +1,5 @@
 # Greetings 👋
-<a href="#"><img align="right" src="https://stats.ziling.moe/api?username=auroraziling&theme=dracula&show_icons=true&hide_title=true&show=reviews,prs_merged&hide=contrib&include_repo=Sylinko/everywhere-website,Sylinko/jsonl-viewer"></img></a>
+<a href="#"><img align="right" src="https://github-stats.ziling.moe/api?username=auroraziling&theme=material-palenight&show_icons=true&hide_title=true&show=reviews,prs_merged&include_all_commits=true&include_repo=Sylinko/everywhere-website,Sylinko/jsonl-viewer"></img></a>
 
 <br/>
 
@@ -12,7 +12,7 @@
 
 ![](https://visitor-badge.laobi.icu/badge?page_id=AuroraZiling.AuroraZiling)
 
-<a href="#"><img align="right" src="https://stats.ziling.moe/api/top-langs/?username=auroraziling&hide=javascript,html,css,scss,powershell,batchfile,lua,xmake,cmake&layout=compact&theme=dracula&include_repo=Sylinko/everywhere-website,Sylinko/jsonl-viewer"></img></a>
+<a href="#"><img align="right" src="https://github-stats.ziling.moe/api/top-langs?username=auroraziling&langs_count=4&layout=compact&theme=material-palenight&include_repo=Sylinko/everywhere-website,Sylinko/jsonl-viewer"></img></a>
 
 ### Social
 - Email: [artemis-li@sylinko.com](mailto:artemis-li@sylinko.com) / [auroraziling@gmail.com](mailto:auroraziling@gmail.com)
@@ -29,7 +29,7 @@
 
 [![wakatime](https://wakatime.com/badge/user/46cb5fcb-d32f-479d-959e-856401b74619.svg)](https://wakatime.com/@46cb5fcb-d32f-479d-959e-856401b74619)
 
-![My WakaTime Status](https://stats.ziling.moe/api/wakatime?username=artemisli&hide_title=true&theme=dracula&layout=compact&langs_count=5)
+![My WakaTime Status](https://github-stats.ziling.moe/api/wakatime?username=artemisli&hide_title=true&theme=dracula&layout=compact&langs_count=5)
 
 [.NET Core]: https://img.shields.io/badge/.NET_Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white
 [.NET-url]: https://dotnet.microsoft.com/
